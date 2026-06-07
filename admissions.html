@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admissions 2026-27 | JGS Group of Institutes</title>
+    <meta name="description" content="Apply to JGS Group of Institutes for B.Tech, Intermediate and School admissions with reference confirmation." />
+    <link rel="canonical" href="https://www.jgsinstitutes.edu.in/admissions.html" />
+    <meta property="og:title" content="JGS Admissions 2026-27" />
+    <meta property="og:description" content="Submit your JGS admission enquiry and generate a reference number." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.jgsinstitutes.edu.in/admissions.html" />
+    <meta property="og:image" content="assets/images/campus-main.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/config.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/pages/admissions.js"></script>
+  </head>
+  <body>
+    <main id="main">
+      <section class="admission-hero">
+        <img src="assets/images/campus-main.jpg" width="1024" height="591" alt="JGS campus admissions building" />
+        <div class="admission-hero-grid">
+          <div>
+            <span class="eyebrow">Admissions 2026-27</span>
+            <h1>Start your JGS admission with clear counselling.</h1>
+            <p>B.Tech, Intermediate, and School admissions are open. Share your enquiry, get a reference number, and let the admissions desk guide eligibility, fees, documents, and campus visit slots.</p>
+            <div class="hero-actions"><a class="btn gold" href="#admission-form-section">Submit Enquiry</a><a class="btn light" href="tel:+912248901100">Call Admissions</a></div>
+          </div>
+          <aside class="admission-priority-card">
+            <span>Priority Round</span>
+            <h2 data-countdown>Priority admissions round active</h2>
+            <p>Early enquiries get faster counselling, campus visit planning, and document guidance.</p>
+            <div class="admission-mini-stats"><strong>KG-PG</strong><strong>6 Branches</strong><strong>100+ Recruiters</strong></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section white admission-steps-section">
+        <div class="section-head"><span class="eyebrow">Process</span><h2>Five clear steps to admission.</h2><p>No confusing process. The admissions desk guides every stage from enquiry to onboarding.</p></div>
+        <div class="admission-steps">
+          <article><span>01</span><h3>Submit enquiry</h3><p>Share student details, level, course, and visit preference.</p></article>
+          <article><span>02</span><h3>Counselling call</h3><p>Understand eligibility, fee structure, seats, and documents.</p></article>
+          <article><span>03</span><h3>Campus visit</h3><p>Tour classrooms, labs, student spaces, and support desks.</p></article>
+          <article><span>04</span><h3>Documents</h3><p>Complete verification with marksheets and required records.</p></article>
+          <article><span>05</span><h3>Seat confirmation</h3><p>Confirm allotment, payment schedule, and onboarding details.</p></article>
+        </div>
+      </section>
+
+      <section class="section alt admission-apply" id="admission-form-section">
+        <div class="admission-apply-grid">
+          <div>
+            <span class="eyebrow">Apply</span>
+            <h2>Generate your admission reference.</h2>
+            <p>Submit the form once. Your reference number appears instantly, and the admissions team can use it for follow-up counselling.</p>
+            <div class="admission-support-card">
+              <h3>Admissions desk</h3>
+              <p>Call or WhatsApp for course choice, eligibility, fee guidance, campus visit slots, and document support.</p>
+              <div class="actions"><a class="btn gold" href="tel:+912248901100">Call</a><a class="btn" href="https://wa.me/919820001100" target="_blank" rel="noopener">WhatsApp</a></div>
+            </div>
+            <div id="admission-result" class="result card" hidden tabindex="-1"></div>
+          </div>
+          <form class="form admission-form-panel" id="admission-form">
+            <div class="form-grid">
+              <label>Name<input name="fullName" required autocomplete="name" /></label>
+              <label>Mobile<input name="phone" required autocomplete="tel" /></label>
+              <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+              <label>Level<select name="level" required><option value="">Select level</option><option>School</option><option>Intermediate</option><option>B.Tech</option></select></label>
+              <label>Course<select name="course" required><option value="">Select course</option><option>School Classes</option><option>Intermediate Science</option><option>Intermediate Commerce</option><option>B.Tech CSE</option><option>B.Tech AI & ML</option><option>B.Tech ECE</option><option>B.Tech EEE</option><option>B.Tech Mechanical</option><option>B.Tech Civil</option></select></label>
+              <label>Campus visit preference<select name="visitPreference"><option>Weekday morning</option><option>Weekday afternoon</option><option>Saturday</option><option>Call me first</option></select></label>
+            </div>
+            <label>Message<textarea name="message" placeholder="Tell us your admission query."></textarea></label>
+            <button class="btn gold" type="submit">Generate Reference</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section white admission-docs">
+        <div class="section-head"><span class="eyebrow">Documents</span><h2>Keep these ready for counselling.</h2></div>
+        <div class="grid cols-3">
+          <article class="card"><h3>Student records</h3><p>Previous marksheets, transfer certificate, ID proof, and passport-size photographs.</p></article>
+          <article class="card"><h3>Eligibility details</h3><p>Course preference, branch choice, entrance or board details, and academic counselling notes.</p></article>
+          <article class="card"><h3>Fee support</h3><p>Scholarship certificates, category documents if applicable, instalment queries, and hostel or transport needs.</p></article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
